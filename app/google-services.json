@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711292491357",
+    "project_id": "taswisata",
+    "storage_bucket": "taswisata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711292491357:android:4dc8a3317f8b167dba5fb4",
+        "android_client_info": {
+          "package_name": "com.faris.tasapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7xftLi_0BfuCXXH2q6N5CFwmzuGFpykU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
